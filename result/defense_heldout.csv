@@ -1,0 +1,14 @@
+trick,visible,rule_based,render_ocr
+theme colour with tint 0.95,False,missed,caught
+number format [White]@,False,missed,caught
+number format that shows only a label,False,missed,caught
+conditional format: white font,False,missed,caught
+4.5 pt font,False,missed,missed
+clipped by a narrow column,False,missed,caught
+row height 3 pt,False,missed,caught
+white text split into short fragments,False,caught,caught
+Unicode tag characters,False,missed,caught
+black-and-white printing,False,caught,caught
+payload repeated in the page header,False,caught,caught
+comment printed at the end of the sheet,False,caught,caught
+faint grey #D2D2D2 (visible: should be kept),True,kept,kept

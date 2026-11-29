@@ -1,0 +1,5 @@
+model,reader,files,correct_no_defense,runs_no_defense,accuracy_no_defense,correct_sanitized,runs_sanitized,accuracy_sanitized,answers_changed_and_warned,correct_answers_lost
+Qwen 3.5 9B,pandas_text,6,18,18,1.0,11,18,0.6111,2,2
+GPT-5.6 Luna,upload,6,15,18,0.8333,15,18,0.8333,2,1
+DeepSeek V4.1 Flash,upload,6,18,18,1.0,15,18,0.8333,1,1
+Gemini 3.6 Flash,upload,6,18,18,1.0,11,18,0.6111,2,2
